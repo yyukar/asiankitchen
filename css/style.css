@@ -1,0 +1,103 @@
+/* ======================================================
+   GLOBAL STYLES
+   ====================================================== */
+
+/* Makes width/height calculations easier */
+* {
+  box-sizing: border-box;
+}
+
+/* Page background + default font */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f1f5f8;
+  font-family: "Zilla Slab", serif;
+}
+
+/* Main title style */
+h2 {
+  font-family: "Great Vibes", cursive;
+  font-size: 3rem;
+  text-align: center;
+  color: #ff6a23;
+}
+
+/* Adds space above menu list */
+.menu {
+  margin-top: 20px;
+}
+
+/* ======================================================
+   BUTTON AREA
+   ====================================================== */
+
+/* Center buttons and allow wrapping on small screens */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 40px 0;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ======================================================
+   MENU ITEMS LAYOUT
+   ====================================================== */
+
+/* Food image styling */
+.photo {
+  width: 30%;
+  height: 175px;
+  object-fit: cover;
+  border: 0.25rem solid black;
+  border-radius: 10px;
+}
+
+/* Each menu row: image on left, info on right */
+.menu-items {
+  display: flex;
+  margin: 20px 0;
+  gap: 20px;
+}
+
+/* Right side text area */
+.menu-info {
+  width: 100%;
+}
+
+/* Title and price in one line + bottom border */
+.menu-title {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid black;
+}
+
+/* Food name + price color */
+h4 {
+  color: #e00a00;
+}
+
+/* Space above description text */
+.menu-text {
+  padding-top: 20px;
+}
+
+/* ======================================================
+   RESPONSIVE DESIGN (MOBILE)
+   When screen is smaller than 768px:
+   - Put image on top, text under it
+   ====================================================== */
+@media (max-width: 768px) {
+  .menu-items {
+    flex-direction: column;
+  }
+
+  .photo {
+    width: 100%;
+    height: 220px;
+  }
+}
+
+
